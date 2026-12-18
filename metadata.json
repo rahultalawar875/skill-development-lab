@@ -1,0 +1,6 @@
+{
+  "name": "Grammar and Clarity Fixer",
+  "description": "AI-powered English grammar, spelling, punctuation, clarity, and tone assistant for students, professionals, and teachers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
